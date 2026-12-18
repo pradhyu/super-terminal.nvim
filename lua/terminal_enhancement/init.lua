@@ -473,4 +473,13 @@ function M.scrollback(id_or_buf)
   return require("terminal_enhancement.core.lazy_scrollback").open_viewer(id_or_buf)
 end
 
+---Toggle colorful SuperTerminal interactive cheatsheet
+function M.help()
+  return require("terminal_enhancement.ui.cheatsheet").toggle()
+end
+
+M.open_help = function()
+  return require("terminal_enhancement.ui.cheatsheet").open()
+end
+
 return M

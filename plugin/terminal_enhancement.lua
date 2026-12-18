@@ -831,3 +831,9 @@ end, {
   nargs = "?",
   desc = "Prune saved terminal logs older than N days (default: config.lazy_scrollback.retention_days)",
 })
+
+vim.api.nvim_create_user_command("TermHelp", function()
+  term_enh.help()
+end, {
+  desc = "Open colorful SuperTerminal interactive cheatsheet",
+})

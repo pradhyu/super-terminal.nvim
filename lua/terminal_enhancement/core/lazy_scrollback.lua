@@ -718,6 +718,9 @@ function M.open_log_file(path, label, term_buf)
   end
 
   local map_opts = { buffer = vbuf, silent = true, noremap = true }
+  vim.keymap.set("n", "?", function()
+    require("terminal_enhancement.ui.cheatsheet").open()
+  end, map_opts)
   vim.keymap.set("n", "q", close_viewer, map_opts)
   vim.keymap.set("n", "<Esc>", close_viewer, map_opts)
   vim.keymap.set("n", "[", page_older, map_opts)

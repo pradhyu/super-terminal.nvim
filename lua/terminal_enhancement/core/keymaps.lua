@@ -307,6 +307,11 @@ function M.setup()
   vim.keymap.set("n", "<leader>tz", function()
     require("terminal_enhancement.ui.window").toggle_zoom()
   end, { desc = "Toggle Terminal Zoom / Maximize" })
+
+  -- Interactive Colorful Help Cheatsheet
+  vim.keymap.set("n", "<leader>t?", function()
+    require("terminal_enhancement.ui.cheatsheet").toggle()
+  end, { desc = "SuperTerminal: Interactive Help Cheatsheet" })
 end
 
 return M

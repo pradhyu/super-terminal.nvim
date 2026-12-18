@@ -1,6 +1,6 @@
-# ⚡ terminal-enhancement.nvim
+# ⚡ super-terminal.nvim
 
-> **Modern, intelligent, and seamless terminal workflow suite for Neovim.**  
+> **Modern, intelligent, and seamless terminal workflow suite for Neovim** (`require("terminal_enhancement")`).  
 > High-performance multi-direction terminals, smart link & stacktrace resolution, atomic multi-line code runners, multi-select process termination, and automatic background resource management.
 
 ---
@@ -48,8 +48,9 @@ Add the following spec to `~/.config/nvim/lua/plugins/terminal_enhancement.lua` 
 ```lua
 return {
   {
-    dir = "~/git/neovim-config-spec/terminal-enhancement", -- or git repo URI
-    name = "terminal-enhancement.nvim",
+    "pradhyu/super-terminal.nvim",
+    -- dir = "~/git/super-terminal.nvim", -- Local development
+    main = "terminal_enhancement",
     cmd = {
       "TermToggle",
       "TermFloat",
